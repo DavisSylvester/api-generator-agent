@@ -38,3 +38,6 @@ report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
 
 # LangGraph API
 .langgraph_api
+
+# Claude Code settings: local to each machine, never committed
+.claude/*settings*.json
